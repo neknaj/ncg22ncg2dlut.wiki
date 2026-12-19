@@ -1,0 +1,10 @@
+# ncg22ncg2dlut
+
+Neknaj Circuit Game 2 to Neknaj Circuit Game 2D LUT
+
+[NCG2](https://github.com/neknaj/circuitgame2)で記述した論理回路を[NCG2DLUT](https://github.com/neknaj/ncg2dlut_spec)に変換するプログラムである。
+
+## 最適化
+
+1. [何故NORが減るのか](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-01)
+2. [セル使用率と出力端子使用率](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-02)
