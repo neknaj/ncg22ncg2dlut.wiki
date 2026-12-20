@@ -16,3 +16,4 @@ Neknaj Circuit Game 2 to Neknaj Circuit Game 2D LUT
 8. [階層的な配置と配線の最適化](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-08)
 9. [280 KiBのRAMを構成する](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-09)
 10. [組み合わせ回路の同期を省略する](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-10)
+11. [RAMの端子位置をCPUの配置に合わせる](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-11)
