@@ -12,3 +12,7 @@ Neknaj Circuit Game 2 to Neknaj Circuit Game 2D LUT
 4. [24×24セルに256 Bを格納する](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-04)
 5. [配線の途中で演算する](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-05)
 6. [ALUの面積の何割が配線か](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-06)
+7. [演算回路を通信路に組み込む](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-07)
+8. [階層的な配置と配線の最適化](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-08)
+9. [280 KiBのRAMを構成する](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-09)
+10. [組み合わせ回路の同期を省略する](https://github.com/neknaj/ncg22ncg2dlut/wiki/Optimization-10)
